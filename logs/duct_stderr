@@ -1,0 +1,88 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:55:16,130 [    INFO] Validating 56 files
+2026-12-13 04:55:26,578 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:55:26,968 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:55:27,476 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:55:27,482 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:55:27,586 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:55:27,684 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:55:27,724 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:55:27,938 [    INFO] [1/56] sub-RatR3/sub-RatR3_ses-RatR3-03ANT-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:28,315 [    INFO] [2/56] sub-RatR3/sub-RatR3_ses-RatR3-05DG-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:28,469 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:55:28,766 [    INFO] [3/56] sub-RatR3/sub-RatR3_ses-RatR3-06base3_ecephys.nwb: 1 issue
+2026-12-13 04:55:28,940 [    INFO] [4/56] sub-RatR3/sub-RatR3_ses-RatR3-07CA1-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:29,036 [    INFO] [5/56] sub-RatR3/sub-RatR3_ses-RatR3-04base2_ecephys.nwb: 1 issue
+2026-12-13 04:55:29,340 [    INFO] [6/56] sub-RatR3/sub-RatR3_ses-RatR3-02base1_ecephys.nwb: 1 issue
+2026-12-13 04:55:29,341 [    INFO] [7/56] sub-RatR3/sub-RatR3_ses-RatR3-00base0_ecephys.nwb: 1 issue
+2026-12-13 04:55:30,238 [    INFO] [8/56] sub-RatR3/sub-RatR3_ses-RatR3-01CA3-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:31,351 [    INFO] [9/56] sub-RatR6/sub-RatR6_ses-RatR6-01ANT-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:32,224 [    INFO] [10/56] sub-RatR6/sub-RatR6_ses-RatR6-03DG-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:32,392 [    INFO] [11/56] sub-RatR6/sub-RatR6_ses-RatR6-02base1_ecephys.nwb: 1 issue
+2026-12-13 04:55:32,557 [    INFO] [12/56] sub-RatR6/sub-RatR6_ses-RatR6-04base2_ecephys.nwb: 1 issue
+2026-12-13 04:55:32,718 [    INFO] [13/56] sub-RatR6/sub-RatR6_ses-RatR6-05CA1-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:33,563 [    INFO] [14/56] sub-RatR6/sub-RatR6_ses-RatR6-00base0_ecephys.nwb: 1 issue
+2026-12-13 04:55:34,027 [    INFO] [15/56] sub-RatR6/sub-RatR6_ses-RatR6-07CA3-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:34,117 [    INFO] [16/56] sub-RatR6/sub-RatR6_ses-RatR6-06base3_ecephys.nwb: 1 issue
+2026-12-13 04:55:35,324 [    INFO] [17/56] sub-RatR5/sub-RatR5_ses-RatR5-02base1_ecephys.nwb: 1 issue
+2026-12-13 04:55:36,116 [    INFO] [18/56] sub-RatR5/sub-RatR5_ses-RatR5-06base3_ecephys.nwb: 1 issue
+2026-12-13 04:55:36,328 [    INFO] [19/56] sub-RatR5/sub-RatR5_ses-RatR5-07CA3-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:36,626 [    INFO] [20/56] sub-RatR5/sub-RatR5_ses-RatR5-01CA1-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:36,812 [    INFO] [21/56] sub-RatR5/sub-RatR5_ses-RatR5-03ANT-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:37,468 [    INFO] [22/56] sub-RatR5/sub-RatR5_ses-RatR5-00base0_ecephys.nwb: 1 issue
+2026-12-13 04:55:37,933 [    INFO] [23/56] sub-RatR5/sub-RatR5_ses-RatR5-05DG-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:38,063 [    INFO] [24/56] sub-RatR5/sub-RatR5_ses-RatR5-04base2_ecephys.nwb: 1 issue
+2026-12-13 04:55:39,244 [    INFO] [25/56] sub-RatR2/sub-RatR2_ses-RatR2-05CA1-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:39,856 [    INFO] [26/56] sub-RatR2/sub-RatR2_ses-RatR2-01DG-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:40,237 [    INFO] [27/56] sub-RatR2/sub-RatR2_ses-RatR2-03ANT-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:40,313 [    INFO] [28/56] sub-RatR2/sub-RatR2_ses-RatR2-00base0_ecephys.nwb: 1 issue
+2026-12-13 04:55:41,751 [    INFO] [29/56] sub-RatR2/sub-RatR2_ses-RatR2-06base3_ecephys.nwb: 1 issue
+2026-12-13 04:55:41,886 [    INFO] [30/56] sub-RatR2/sub-RatR2_ses-RatR2-02base1_ecephys.nwb: 1 issue
+2026-12-13 04:55:42,039 [    INFO] [31/56] sub-RatR2/sub-RatR2_ses-RatR2-07CA3-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:42,263 [    INFO] [32/56] sub-RatR7/sub-RatR7_ses-RatR7-07CA3-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:42,345 [    INFO] [33/56] sub-RatR2/sub-RatR2_ses-RatR2-04base2_ecephys.nwb: 1 issue
+2026-12-13 04:55:43,662 [    INFO] [34/56] sub-RatR7/sub-RatR7_ses-RatR7-02base1_ecephys.nwb: 1 issue
+2026-12-13 04:55:44,747 [    INFO] [35/56] sub-RatR7/sub-RatR7_ses-RatR7-00base0_ecephys.nwb: 1 issue
+2026-12-13 04:55:44,887 [    INFO] [36/56] sub-RatR7/sub-RatR7_ses-RatR7-01DG-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:45,427 [    INFO] [37/56] sub-RatR7/sub-RatR7_ses-RatR7-05CA1-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:45,713 [    INFO] [38/56] sub-RatR7/sub-RatR7_ses-RatR7-04base2_ecephys.nwb: 1 issue
+2026-12-13 04:55:47,313 [    INFO] [39/56] sub-RatR1/sub-RatR1_ses-RatR1-06base3_ecephys.nwb: 1 issue
+2026-12-13 04:55:47,566 [    INFO] [40/56] sub-RatR7/sub-RatR7_ses-RatR7-06base3_ecephys.nwb: 1 issue
+2026-12-13 04:55:47,630 [    INFO] [41/56] sub-RatR7/sub-RatR7_ses-RatR7-03ANT-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:47,958 [    INFO] [42/56] sub-RatR1/sub-RatR1_ses-RatR1-00base0_ecephys.nwb: 1 issue
+2026-12-13 04:55:48,139 [    INFO] [43/56] sub-RatR1/sub-RatR1_ses-RatR1-05ANT-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:49,427 [    INFO] [44/56] sub-RatR1/sub-RatR1_ses-RatR1-02base1_ecephys.nwb: 1 issue
+2026-12-13 04:55:50,018 [    INFO] [45/56] sub-RatR1/sub-RatR1_ses-RatR1-01CA1-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:50,199 [    INFO] [46/56] sub-RatR1/sub-RatR1_ses-RatR1-07DG-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:50,813 [    INFO] [47/56] sub-RatR1/sub-RatR1_ses-RatR1-03CA3-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:50,827 [    INFO] [48/56] sub-RatR1/sub-RatR1_ses-RatR1-04base2_ecephys.nwb: 1 issue
+2026-12-13 04:55:51,995 [    INFO] [49/56] sub-RatR4/sub-RatR4_ses-RatR4-00base0_ecephys.nwb: 1 issue
+2026-12-13 04:55:52,359 [    INFO] [50/56] sub-RatR4/sub-RatR4_ses-RatR4-03DG-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:52,540 [    INFO] [51/56] sub-RatR4/sub-RatR4_ses-RatR4-04base2_ecephys.nwb: 1 issue
+2026-12-13 04:55:53,340 [    INFO] [52/56] sub-RatR4/sub-RatR4_ses-RatR4-05ANT-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:53,875 [    INFO] [53/56] sub-RatR4/sub-RatR4_ses-RatR4-07CA3-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:54,123 [    INFO] [54/56] sub-RatR4/sub-RatR4_ses-RatR4-06base3_ecephys.nwb: 1 issue
+2026-12-13 04:55:55,425 [    INFO] [55/56] sub-RatR4/sub-RatR4_ses-RatR4-01CA1-stim_ecephys.nwb: 1 issue
+2026-12-13 04:55:55,532 [    INFO] [56/56] sub-RatR4/sub-RatR4_ses-RatR4-02base1_ecephys.nwb: 1 issue
+2026-12-13 04:55:56,738 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 112
+By severity:
+  ERROR: 56
+  INFO: 56
+By validator:
+  dandi: 56
+  nwbinspector: 56
+By standard:
+  DANDI-LAYOUT: 56
+  N/A: 56
+2026-12-13 04:55:56,738 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.55.14Z-3919.log
+2026-12-13 04:55:57,609 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.55.57Z-17700.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
